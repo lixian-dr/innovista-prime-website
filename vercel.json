@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "innovista-prime-website.vercel.app" }], "destination": "https://innovistaprime.com/:path*", "permanent": true }
+  ]
+}
