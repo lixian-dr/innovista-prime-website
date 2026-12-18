@@ -31,6 +31,8 @@
   /* buttons */
   .btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;padding:14px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
   .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue-2)}
   .btn-wa{background:var(--wa);color:#fff}
   .btn-wa:hover{background:#178f47}
   .btn-light{background:#fff;color:var(--blue)}
@@ -181,6 +183,21 @@
   footer .brand{color:#fff}
   footer .logo{background:#fff;color:var(--blue)}
 
+  /* Samples */
+  .samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}
+  .sample{border:1px solid var(--grey);border-radius:var(--radius);overflow:hidden;background:#fff;cursor:zoom-in;text-align:left;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+  .sample:hover,.sample:focus-visible{box-shadow:var(--shadow);transform:translateY(-2px)}
+  .sample picture{display:block;width:100%}
+  .sample img{display:block;width:100%;height:auto;aspect-ratio:1100/778;object-fit:cover;object-position:top;background:var(--blue-soft);border-bottom:1px solid var(--grey)}
+  .sample span{padding:12px 14px 2px;font-family:Montserrat,sans-serif;font-weight:700;color:var(--blue);font-size:.95rem}
+  .sample small{padding:0 14px 14px;color:var(--muted);font-size:.85rem}
+  .sample-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+  .sample-cta p{color:var(--muted);font-size:.92rem;flex-basis:100%}
+  .viewer{position:fixed;inset:0;z-index:90;background:rgba(10,15,25,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+  .viewer[hidden]{display:none}
+  .viewer img{max-width:100%;max-height:80vh;border-radius:8px;background:#fff;touch-action:pinch-zoom}
+  .viewer p{color:#fff;margin-top:10px;font-family:Montserrat,sans-serif;font-weight:600;text-align:center}
+  .viewer button{position:absolute;top:12px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:1.4rem;cursor:pointer}
   /* WhatsApp: choose a service first */
   .wa-sheet{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center;background:rgba(17,24,39,.45)}
   .wa-sheet[hidden]{display:none}
@@ -222,6 +239,7 @@
       <ul>
         <li><a href="#huduma" data-en="Services">Huduma</a></li>
         <li><a href="#bidhaa" data-en="Products">Bidhaa</a></li>
+        <li><a href="#sampuli" data-en="Samples">Sampuli</a></li>
         <li><a href="#inakuja" data-en="Coming soon">Inakuja</a></li>
         <li><a href="#kuhusu" data-en="About">Kuhusu sisi</a></li>
         <li><a href="#maswali" data-en="FAQ">Maswali</a></li>
@@ -358,6 +376,41 @@
   </section>
 
   <!-- ORDER -->
+  <section id="sampuli" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow" data-en="Samples">Sampuli</div>
+      <h2 data-en="See our work before you buy">Ona kazi yetu kabla ya kununua</h2>
+      <p class="lead" data-en="These are real pages from our schemes of work and log books. Tap a page to see it larger.">Hizi ni kurasa halisi za maazimio ya kazi na logbook zetu. Gusa ukurasa kuuona kwa ukubwa.</p>
+      <div class="samples">
+        <button type="button" class="sample" data-full="samples/sample-scheme-cover.jpg" data-cap="Jalada la scheme" data-cap-en="Scheme cover page">
+          <picture><source srcset="samples/sample-scheme-cover.webp" type="image/webp"><img src="samples/sample-scheme-cover.jpg" alt="Jalada la scheme" loading="lazy" width="1100" height="778"></picture>
+          <span data-en="Scheme cover page">Jalada la scheme</span>
+          <small data-en="Every scheme and log book opens with a cover showing the school and teacher.">Kila scheme na logbook inaanza na jalada lenye jina la shule na la mwalimu.</small>
+        </button>
+        <button type="button" class="sample" data-full="samples/sample-scheme-biology.jpg" data-cap="Scheme of Work · Biology Kidato I" data-cap-en="Scheme of Work · Biology Form One">
+          <picture><source srcset="samples/sample-scheme-biology.webp" type="image/webp"><img src="samples/sample-scheme-biology.jpg" alt="Scheme of Work · Biology Kidato I" loading="lazy" width="1100" height="778"></picture>
+          <span data-en="Scheme of Work · Biology Form One">Scheme of Work · Biology Kidato I</span>
+          <small data-en="Competences, activities, weeks, periods, methods, tools and TIE textbook references.">Umahiri, shughuli, wiki, vipindi, mbinu, zana na marejeo ya kitabu cha TIE.</small>
+        </button>
+        <button type="button" class="sample" data-full="samples/sample-andalio-kiswahili.jpg" data-cap="Andalio la Kazi · Kiswahili Kidato II" data-cap-en="Scheme of Work · Kiswahili Form Two (in Kiswahili)">
+          <picture><source srcset="samples/sample-andalio-kiswahili.webp" type="image/webp"><img src="samples/sample-andalio-kiswahili.jpg" alt="Andalio la Kazi · Kiswahili Kidato II" loading="lazy" width="1100" height="778"></picture>
+          <span data-en="Scheme of Work · Kiswahili Form Two (in Kiswahili)">Andalio la Kazi · Kiswahili Kidato II</span>
+          <small data-en="Kiswahili-medium subjects come fully in Kiswahili.">Masomo ya Kiswahili yanaandaliwa kwa Kiswahili kamili.</small>
+        </button>
+        <button type="button" class="sample" data-full="samples/sample-logbook-history.jpg" data-cap="Logbook · History Kidato III" data-cap-en="Log book · History Form Three">
+          <picture><source srcset="samples/sample-logbook-history.webp" type="image/webp"><img src="samples/sample-logbook-history.jpg" alt="Logbook · History Kidato III" loading="lazy" width="1100" height="778"></picture>
+          <span data-en="Log book · History Form Three">Logbook · History Kidato III</span>
+          <small data-en="One row per activity, with space for dates and signatures.">Mstari mmoja kwa kila shughuli, nafasi ya tarehe na sahihi.</small>
+        </button>
+      </div>
+      <div class="sample-cta">
+        <a class="btn btn-primary" href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Make your scheme now">Tengeneza scheme yako sasa</a>
+        <a class="btn btn-wa wa-link" data-item="Sampuli ya bure (somo na kidato changu)" href="#" target="_blank" rel="noopener"><span data-en="Ask for a free sample">Omba sampuli ya bure</span></a>
+        <p data-en="On the scheme shop you also see the first rows of your own subject and form for free before paying.">Kwenye duka la scheme pia unaona bure mistari ya kwanza ya somo na kidato chako kabla ya kulipa.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="agiza" class="order">
     <div class="wrap order-grid">
       <div>
@@ -530,6 +583,7 @@
   </div>
 </footer>
 
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true"><button type="button" id="vClose" aria-label="Funga">×</button><img id="vImg" alt=""><p id="vCap"></p></div>
 <div class="wa-sheet" id="waSheet" hidden role="dialog" aria-modal="true" aria-labelledby="waSheetTitle">
   <div class="box">
     <h3 id="waSheetTitle" data-en="What do you need?">Unahitaji huduma gani?</h3>
@@ -547,6 +601,19 @@
   var WA = '255692219480';
   var lang = 'sw';
   function waUrl(text){ return 'https://wa.me/' + WA + (text ? '?text=' + encodeURIComponent(text) : ''); }
+
+  // Samples: tap to see larger
+  var viewer = document.getElementById('viewer'), vImg = document.getElementById('vImg'), vCap = document.getElementById('vCap');
+  document.querySelectorAll('.sample').forEach(function(b){
+    b.addEventListener('click', function(){
+      vImg.src = b.dataset.full; var cap = lang === 'en' ? b.dataset.capEn : b.dataset.cap;
+      vImg.alt = cap; vCap.textContent = cap; viewer.hidden = false; document.getElementById('vClose').focus();
+    });
+  });
+  function closeViewer(){ viewer.hidden = true; vImg.removeAttribute('src'); }
+  document.getElementById('vClose').addEventListener('click', closeViewer);
+  viewer.addEventListener('click', function(e){ if (e.target === viewer) closeViewer(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !viewer.hidden) closeViewer(); });
 
   // WhatsApp links. Links with data-item go straight to that item; the general ones open a list of services first.
   var SERVICES = [
