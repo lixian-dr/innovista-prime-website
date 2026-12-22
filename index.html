@@ -428,6 +428,8 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
 
   // Free training: on, paused or hidden, as set in mipangilio.js (without that file: on)
   var training = (window.MIPANGILIO || {}).mafunzo;
+  var group = String((window.MIPANGILIO || {}).kundi || '');
+  if (!/^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+/.test(group)) group = '';
   if (training !== 'subiri' && training !== 'ficha') training = 'wazi';
   document.querySelectorAll('[data-train]').forEach(function(e){ e.hidden = training === 'ficha' || (e.dataset.train === 'wazi' && training !== 'wazi'); });
   document.querySelectorAll('[data-when]').forEach(function(e){ e.hidden = e.dataset.when !== training; });
@@ -488,7 +490,7 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
     document.querySelectorAll('.wa-link').forEach(function(a){
       var item = a.getAttribute('data-item');
       if (a.dataset.join) {
-        a.href = waUrl(training === 'subiri' ? (lang === 'en' ? 'Hello Innovista Prime, please tell me when the free teacher training starts again.' : 'Habari Innovista Prime, naomba kujulishwa mafunzo ya bure kwa walimu yakianza tena.') : (lang === 'en' ? 'Hello Innovista Prime, I would like to join the free teacher training.' : 'Habari Innovista Prime, naomba kujiunga na mafunzo ya bure kwa walimu.'));
+        a.href = training === 'wazi' && group ? group : waUrl(training === 'subiri' ? (lang === 'en' ? 'Hello Innovista Prime, please tell me when the free teacher training starts again.' : 'Habari Innovista Prime, naomba kujulishwa mafunzo ya bure kwa walimu yakianza tena.') : (lang === 'en' ? 'Hello Innovista Prime, I would like to join the free teacher training.' : 'Habari Innovista Prime, naomba kujiunga na mafunzo ya bure kwa walimu.'));
       } else if (item && a.dataset.ask) {
         a.href = waUrl(lang === 'en' ? 'Hello Innovista Prime, please send me the price of: ' + item + '. Subject and form: ' : 'Habari Innovista Prime, naomba kujua bei ya: ' + item + '. Somo na kidato: ');
       } else if (item) {
