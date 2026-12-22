@@ -21,7 +21,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font:16px/1.6 Lato,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
 h1,h2,h3,h4,.brand,.btn,nav a,.price,.num{font-family:Montserrat,system-ui,sans-serif}
-a{color:inherit;text-decoration:none}img,svg{display:block}img{max-width:100%;height:auto}ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}img,svg{display:block}img{max-width:100%;height:auto}ul,ol{list-style:none}[hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
 .wrap{width:min(1200px,92%);margin-inline:auto}
 section{padding:88px 0}
@@ -187,7 +187,7 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
   <a href="#top" class="brand"><span class="logo">iP</span>Innovista Prime</a>
   <nav id="nav"><ul>
     <li><a href="#bidhaa" data-en="Products">Bidhaa</a></li><li><a href="#sampuli" data-en="Samples">Sampuli</a></li><li><a href="#mifumo" data-en="School systems">Mifumo ya shule</a></li>
-    <li><a href="#mafunzo" data-en="Training">Mafunzo</a></li><li><a href="#kuhusu" data-en="About">Kuhusu sisi</a></li><li><a href="#wasiliana" data-en="Contact">Wasiliana</a></li>
+    <li data-train><a href="#mafunzo" data-en="Training">Mafunzo</a></li><li><a href="#kuhusu" data-en="About">Kuhusu sisi</a></li><li><a href="#wasiliana" data-en="Contact">Wasiliana</a></li>
   </ul></nav>
   <div class="bar-right">
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="sw" class="on">SW</button><button type="button" data-lang="en">EN</button></div>
@@ -198,7 +198,7 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
 
 <div class="news" id="news">
   <div class="news-tag"><i></i><span data-en="Latest news">Habari mpya</span></div>
-  <div class="news-view"><div class="news-track" id="newsTrack"><ul class="news-set"><li><a href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Schemes of work for 2027 are ready in 14 subjects">Maazimio ya kazi ya 2027 yako tayari kwa masomo 14</a></li><li><a href="#bidhaa" data-en="Offer: a free logbook with every scheme of work or lesson plan you buy">Ofa: logbook ni bure kwa kila azimio la kazi au andalio la somo unalonunua</a></li><li><a href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Periods in our schemes follow the 2023 curriculum guide">Vipindi vya maazimio vinafuata muongozo wa mtaala wa 2023</a></li><li><a href="#mafunzo" data-en="Free teacher training is running on WhatsApp, Monday to Friday">Mafunzo ya bure kwa walimu yanaendelea WhatsApp, Jumatatu hadi Ijumaa</a></li><li><a href="#bidhaa" data-en="Notes for a whole form at TSh 12,000">Notes za kidato kizima kwa TSh 12,000</a></li></ul></div></div>
+  <div class="news-view"><div class="news-track" id="newsTrack"><ul class="news-set"><li><a href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Schemes of work for 2027 are ready in 14 subjects">Maazimio ya kazi ya 2027 yako tayari kwa masomo 14</a></li><li><a href="#bidhaa" data-en="Offer: a free logbook with every scheme of work or lesson plan you buy">Ofa: logbook ni bure kwa kila azimio la kazi au andalio la somo unalonunua</a></li><li><a href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Periods in our schemes follow the 2023 curriculum guide">Vipindi vya maazimio vinafuata muongozo wa mtaala wa 2023</a></li><li data-train="wazi"><a href="#mafunzo" data-en="Free teacher training is running on WhatsApp, Monday to Friday">Mafunzo ya bure kwa walimu yanaendelea WhatsApp, Jumatatu hadi Ijumaa</a></li><li><a href="#bidhaa" data-en="Notes for a whole form at TSh 12,000">Notes za kidato kizima kwa TSh 12,000</a></li></ul></div></div>
   <button type="button" class="news-stop" id="newsStop" aria-label="Simamisha au endeleza habari" aria-pressed="false"><svg class="pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button>
 </div>
 
@@ -346,10 +346,10 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
   </dl><a class="btn btn-blue" href="#wasiliana" data-en="Request a quote for your school">Omba makadirio ya shule yako</a>
 </div></section>
 
-<section id="mafunzo" class="band flip train"><div class="pic"><picture><source srcset="img/training-900.webp" media="(max-width:900px)" type="image/webp"><source srcset="img/training.webp" type="image/webp"><img src="img/training.jpg" alt="Walimu wakijifunza pamoja kwa simu na nyaraka" loading="lazy"></picture></div><div class="txt">
-  <h2 data-en="Free training for teachers">Mafunzo ya bure kwa walimu</h2><p class="lead" data-en="We learn together in a WhatsApp group, Monday to Friday: one part in the morning, one in the evening.">Tunajifunza pamoja kwenye kundi la WhatsApp, Jumatatu hadi Ijumaa: sehemu moja asubuhi, nyingine jioni.</p>
+<section id="mafunzo" class="band flip train" data-train><div class="pic"><picture><source srcset="img/training-900.webp" media="(max-width:900px)" type="image/webp"><source srcset="img/training.webp" type="image/webp"><img src="img/training.jpg" alt="Walimu wakijifunza pamoja kwa simu na nyaraka" loading="lazy"></picture></div><div class="txt">
+  <h2 data-en="Free training for teachers">Mafunzo ya bure kwa walimu</h2><p class="lead" data-when="subiri" hidden data-en="This round of training has ended. Leave a message on WhatsApp and we will tell you when the next one starts.">Awamu hii ya mafunzo imekamilika. Acha ujumbe WhatsApp, nasi tutakujulisha awamu mpya ikianza.</p><p class="lead" data-when="wazi" data-en="We learn together in a WhatsApp group, Monday to Friday: one part in the morning, one in the evening.">Tunajifunza pamoja kwenye kundi la WhatsApp, Jumatatu hadi Ijumaa: sehemu moja asubuhi, nyingine jioni.</p>
   <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span data-en="Schemes of work, IDDR lesson plans and logbooks">Azimio la kazi, andalio la somo (IDDR) na logbook</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span data-en="Assessment tools and Tables of Specifications">Zana za upimaji na Table of Specifications</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span data-en="AI and using your phone for school work">Akili Mnemba (AI) na matumizi ya simu kwa kazi za mwalimu</span></li></ul>
-  <a class="btn btn-blue wa-link" data-item="Kujiunga na mafunzo ya bure kwa walimu" data-join="1" href="https://wa.me/255692219480" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span data-en="Join the training">Jiunge na mafunzo</span></a>
+  <a class="btn btn-blue wa-link" data-item="Kujiunga na mafunzo ya bure kwa walimu" data-join="1" href="https://wa.me/255692219480" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span data-when="wazi" data-en="Join the training">Jiunge na mafunzo</span><span data-when="subiri" hidden data-en="Tell me when it starts">Nijulishe yakianza</span></a>
 </div></section>
 
 <section id="huduma"><div class="wrap">
@@ -403,7 +403,7 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
 
 <footer><div class="wrap"><div class="foot">
   <div><a href="#top" class="brand"><span class="logo">iP</span>Innovista Prime</a><p data-en="Teaching resources and school systems for Tanzanian teachers.">Rasilimali za kufundishia na mifumo ya shule kwa walimu wa Tanzania.</p></div>
-  <div><h3 data-en="Products and services">Bidhaa na huduma</h3><ul><li><a href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Schemes of work">Maazimio ya kazi</a></li><li><a href="#bidhaa" data-en="Lesson plans, logbooks and notes">Maandalio, logbook na notes</a></li><li><a href="#mifumo" data-en="School systems">Mifumo ya shule</a></li><li><a href="#mafunzo" data-en="Free training">Mafunzo ya bure</a></li></ul></div>
+  <div><h3 data-en="Products and services">Bidhaa na huduma</h3><ul><li><a href="https://scheme.innovistaprime.com" target="_blank" rel="noopener" data-en="Schemes of work">Maazimio ya kazi</a></li><li><a href="#bidhaa" data-en="Lesson plans, logbooks and notes">Maandalio, logbook na notes</a></li><li><a href="#mifumo" data-en="School systems">Mifumo ya shule</a></li><li data-train><a href="#mafunzo" data-en="Free training">Mafunzo ya bure</a></li></ul></div>
   <div><h3 data-en="Contact">Mawasiliano</h3><ul><li><a class="wa-link" href="https://wa.me/255692219480" target="_blank" rel="noopener">WhatsApp 0692 219 480</a></li><li><a href="#maswali" data-en="Questions">Maswali</a></li><li><a href="#wasiliana" data-en="Request a quote">Omba makadirio</a></li></ul></div>
 </div><div class="legal"><span>© <span id="yr"></span> Innovista Prime. Ideas Into Impact.</span><span data-en="Photos of people are AI-generated.">Picha za watu zimetengenezwa kwa Akili Mnemba (AI).</span></div></div></footer>
 
@@ -420,10 +420,17 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
   <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
 </a>
 
+<script src="mipangilio.js"></script>
 <script>
 (function(){
   var WA = '255692219480';
   var lang = 'sw';
+
+  // Free training: on, paused or hidden, as set in mipangilio.js (without that file: on)
+  var training = (window.MIPANGILIO || {}).mafunzo;
+  if (training !== 'subiri' && training !== 'ficha') training = 'wazi';
+  document.querySelectorAll('[data-train]').forEach(function(e){ e.hidden = training === 'ficha' || (e.dataset.train === 'wazi' && training !== 'wazi'); });
+  document.querySelectorAll('[data-when]').forEach(function(e){ e.hidden = e.dataset.when !== training; });
   function waUrl(text){ return 'https://wa.me/' + WA + (text ? '?text=' + encodeURIComponent(text) : ''); }
 
   // Samples: tap to see larger
@@ -481,7 +488,7 @@ footer{background:var(--deep);color:#b9c8dc;padding:56px 0 34px}footer .brand{co
     document.querySelectorAll('.wa-link').forEach(function(a){
       var item = a.getAttribute('data-item');
       if (a.dataset.join) {
-        a.href = waUrl(lang === 'en' ? 'Hello Innovista Prime, I would like to join the free teacher training.' : 'Habari Innovista Prime, naomba kujiunga na mafunzo ya bure kwa walimu.');
+        a.href = waUrl(training === 'subiri' ? (lang === 'en' ? 'Hello Innovista Prime, please tell me when the free teacher training starts again.' : 'Habari Innovista Prime, naomba kujulishwa mafunzo ya bure kwa walimu yakianza tena.') : (lang === 'en' ? 'Hello Innovista Prime, I would like to join the free teacher training.' : 'Habari Innovista Prime, naomba kujiunga na mafunzo ya bure kwa walimu.'));
       } else if (item) {
         a.href = waUrl(lang === 'en' ? 'Hello Innovista Prime, I would like to order: ' + item : 'Habari Innovista Prime, ningependa kuagiza: ' + item);
       } else {

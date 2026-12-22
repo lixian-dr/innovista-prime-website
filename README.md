@@ -9,3 +9,5 @@ Tovuti ya static (HTML/CSS/JS, faili moja) ya Innovista Prime: Kiswahili kwanza,
 Kuweka mtandaoni: Vercel → Add New → Project → chagua repo hii → Deploy (hakuna build). Kila push kwenye `main` inasasisha tovuti.
 
 - Domain: https://innovistaprime.com (www redirects to it); the old innovista-prime-website.vercel.app address redirects here.
+
+- `mipangilio.js`: swichi ya sehemu ya mafunzo (`wazi`, `subiri`, `ficha`). Badilisha neno moja, hifadhi, website inajisasisha.
