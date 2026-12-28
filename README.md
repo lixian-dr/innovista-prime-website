@@ -11,3 +11,5 @@ Kuweka mtandaoni: Vercel → Add New → Project → chagua repo hii → Deploy 
 - Domain: https://innovistaprime.com (www redirects to it); the old innovista-prime-website.vercel.app address redirects here.
 
 - `mipangilio.js`: swichi ya sehemu ya mafunzo (`wazi`, `subiri`, `ficha`). Badilisha neno moja, hifadhi, website inajisasisha.
+
+- Bei: ofa ya azimio (TSh 1,000) inaisha yenyewe baada ya 11 Januari 2027 (`data-offer` na `offer` kwenye `index.html`). Bei halisi ya duka iko kwenye database (`sow_price`, angalia repo ya innovista-prime-scheme); zibadilishe pamoja.
