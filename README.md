@@ -12,4 +12,4 @@ Kuweka mtandaoni: Vercel → Add New → Project → chagua repo hii → Deploy 
 
 - `mipangilio.js`: swichi ya sehemu ya mafunzo (`wazi`, `subiri`, `ficha`). Badilisha neno moja, hifadhi, website inajisasisha.
 
-- Bei: ofa ya azimio (TSh 1,000) inaisha yenyewe baada ya 11 Januari 2027 (`data-offer` na `offer` kwenye `index.html`). Bei halisi ya duka iko kwenye database (`sow_price`, angalia repo ya innovista-prime-scheme); zibadilishe pamoja.
+- Bei, ofa na masomo yenye notes: mmiliki anabadilisha kwenye https://scheme.innovistaprime.com/admin.html ("Bei na ofa"). Ukurasa unazisoma kutoka database (`sow_prices`) na kuzijaza kwenye `data-p`.
