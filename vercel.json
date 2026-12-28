@@ -1,5 +1,30 @@
 {
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "innovista-prime-website.vercel.app" }], "destination": "https://innovistaprime.com/:path*", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "innovista-prime-website.vercel.app"
+        }
+      ],
+      "destination": "https://innovistaprime.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/admin",
+      "destination": "https://scheme.innovistaprime.com/admin.html",
+      "permanent": false
+    },
+    {
+      "source": "/admin.html",
+      "destination": "https://scheme.innovistaprime.com/admin.html",
+      "permanent": false
+    },
+    {
+      "source": "/msimamizi",
+      "destination": "https://scheme.innovistaprime.com/admin.html",
+      "permanent": false
+    }
   ]
 }
